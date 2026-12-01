@@ -1,7 +1,7 @@
 # hospital-readmission-analytics
 An end-to-end healthcare analytics project investigating hospital readmission patterns using SQL, Excel, Python, Power BI, R and SAS.
 
-## Python Exploratory Data Analysis and Data Quality Assessment
+## Phase 2: Python Exploratory Data Analysis and Data Quality Assessment
 
 ### Tools Used
 - Python
@@ -44,7 +44,7 @@ An interactive Power BI dashboard was developed to summarize hospital encounters
 ### Project Status
 In Progress — Additional data cleaning, statistical analysis and dashboard enhancements will be conducted in subsequent phases.
 
-## Descriptive Statistical Analysis Using R
+## Phase 4: Descriptive Statistical Analysis Using R
 
 ### Objective
 
