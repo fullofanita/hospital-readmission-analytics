@@ -1,7 +1,7 @@
 # hospital-readmission-analytics
 An end-to-end healthcare analytics project investigating hospital readmission patterns using SQL, Excel, Python, Power BI, R and SAS.
 
-## Phase 2: Python Exploratory Data Analysis and Data Quality Assessment
+## Python Exploratory Data Analysis and Data Quality Assessment
 
 ### Tools Used
 - Python
@@ -43,3 +43,35 @@ An interactive Power BI dashboard was developed to summarize hospital encounters
 
 ### Project Status
 In Progress — Additional data cleaning, statistical analysis and dashboard enhancements will be conducted in subsequent phases.
+
+## Descriptive Statistical Analysis Using R
+
+### Objective
+
+Conduct descriptive statistical analysis of hospital encounter data to characterize hospital length of stay, medication utilization, demographic characteristics, and readmission outcomes.
+
+### Methodology
+
+- Imported and explored the dataset using R and the `readr` package.
+- Examined dataset dimensions, structure, and variable classifications.
+- Calculated measures of central tendency and dispersion.
+- Generated frequency distributions, proportions, and percentages for categorical variables.
+
+### Key Statistical Findings
+
+- **Length of hospital stay:** The mean hospital stay was 4.40 days (SD = 2.99), with a median of 4 days and an IQR of 4 days. Hospital stays ranged from 1 to 14 days.
+- **Medication utilization:** The average number of medications administered per encounter was 16.02, with a median of 15 medications.
+- **Readmission outcomes:** Of the 101,766 hospital encounters, 53.91% had no recorded readmission, 34.93% had readmission after 30 days, and 11.16% had readmission within 30 days.
+- **Gender distribution:** Female encounters accounted for 54,708 records, compared with 47,055 male encounters and three unknown or invalid records.
+- **Age distribution:** The 70–79 age group was the most frequently represented, accounting for 26,068 encounters.
+
+### Limitations
+
+- The unit of analysis is a hospital encounter rather than a unique patient.
+- Descriptive statistics do not establish causal relationships.
+- Potential missing values, repeated patient encounters, and confounding variables require further investigation.
+- Distributional characteristics require additional graphical or statistical assessment.
+
+### Tools and Techniques
+
+R, RStudio, readr, exploratory data analysis, descriptive statistics, frequency analysis, and statistical interpretation.
